@@ -5,10 +5,10 @@ import {
   Users, Timer, Sparkles, ArrowRight, Camera, Target, MessageCircle, KeyRound,
   BookOpen, CalendarDays, BarChart3, Snowflake, Search, Send, Trophy, Palette,
   Smile, Server, Flag, Gauge, ShieldCheck, Trash2, Smartphone, Bell, LayoutGrid,
-  ListChecks, DoorOpen, ImagePlus, UserCircle, ChevronDown, Menu, X, Flame, Check,
+  ListChecks, DoorOpen, ImagePlus, UserCircle, ChevronDown, Menu, X, Flame, Check, LogIn,
 } from 'lucide-react';
 
-import { BETA_URL, CONTACT_EMAIL } from '../config.js';
+import { BETA_URL, APP_URL, CONTACT_EMAIL } from '../config.js';
 import { Phone, Coin } from './Phone.jsx';
 import {
   FocusScreen, GroupScreen, ChatScreen, ReportScreen, LeaderboardScreen,
@@ -522,12 +522,18 @@ function Beta() {
               ) : (
                 <span className="beta__soon"><Smartphone size={18} /> Приглашения в бету рассылаются постепенно</span>
               )}
+              {APP_URL && (
+                <a className="btn btn--light btn--lg" href={APP_URL} target="_blank" rel="noopener noreferrer">
+                  <LogIn size={18} /> Войти в веб-версию
+                </a>
+              )}
               {CONTACT_EMAIL && (
                 <a className="btn btn--outline-light btn--lg" href={`mailto:${CONTACT_EMAIL}`}>Написать нам</a>
               )}
             </div>
             <ul className="beta__facts">
               <li><Check size={16} /> Android</li>
+              <li><Check size={16} /> Веб-версия</li>
               <li><Check size={16} /> Демо-режим без аккаунта</li>
               <li><Check size={16} /> 13+</li>
             </ul>
