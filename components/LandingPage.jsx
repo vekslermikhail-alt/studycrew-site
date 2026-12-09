@@ -5,10 +5,10 @@ import {
   Users, Timer, Sparkles, ArrowRight, Camera, Target, MessageCircle, KeyRound,
   BookOpen, CalendarDays, BarChart3, Snowflake, Search, Send, Trophy, Palette,
   Smile, Server, Flag, Gauge, Trash2, Smartphone, Bell, LayoutGrid,
-  ListChecks, DoorOpen, ImagePlus, UserCircle, ChevronDown, Menu, X, Flame, Check,
+  ListChecks, DoorOpen, ImagePlus, UserCircle, ChevronDown, Menu, X, Flame, Check, LogIn,
 } from 'lucide-react';
 
-import { BETA_URL, CONTACT_EMAIL } from '../config.js';
+import { BETA_URL, APP_URL, CONTACT_EMAIL } from '../config.js';
 import { LangProvider, useT } from './i18n/index.js';
 import { Phone, Coin } from './Phone.jsx';
 import {
@@ -479,6 +479,11 @@ function Beta() {
                 </a>
               ) : (
                 <span className="beta__soon"><Smartphone size={18} /> {b.soon}</span>
+              )}
+              {APP_URL && (
+                <a className="btn btn--light btn--lg" href={APP_URL} target="_blank" rel="noopener noreferrer">
+                  <LogIn size={18} /> {b.webApp}
+                </a>
               )}
               {CONTACT_EMAIL && (
                 <a className="btn btn--outline-light btn--lg" href={`mailto:${CONTACT_EMAIL}`}>{b.write}</a>

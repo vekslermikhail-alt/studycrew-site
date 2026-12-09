@@ -174,7 +174,8 @@ const en = {
     join: 'Join the beta',
     soon: 'Beta invites are going out gradually',
     write: 'Contact us',
-    facts: ['Android', 'Demo mode without an account', '13+'],
+    webApp: 'Open the web app',
+    facts: ['Android', 'Web app', 'Demo mode without an account', '13+'],
   },
 
   faq: {
